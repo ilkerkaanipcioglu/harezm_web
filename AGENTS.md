@@ -43,11 +43,9 @@ Update parent docs when parent-level structure, ownership, workflow, or child in
 
 ## Form Integration
 
-- **Trigger**: Activepieces Webhook at `https://cloud.activepieces.com/api/v1/webhooks/2UNdS2U2oQRd5PaLtgINz`
-- **Actions**:
-  - Google Docs: Creates a new document for each submission (`create_document`).
-  - Gmail: Sends form submission email to `info@harezm.com`.
-- **Note**: Fully configured and active. Submissions trigger Google Docs creation and Gmail notifications.
+- **Primary**: NOTINGEN public form `POST https://notingen.com/f/4MvcYgVTdiybyuRiQRLNlMcZaOPZDkDh`. Allowed origins: `harezm.com`, `www.harezm.com`. The Harezm NOTINGEN user sends the submission as a message to İlker.
+- **Secondary**: Activepieces webhook remains best-effort after NOTINGEN accepts the form (`https://cloud.activepieces.com/api/v1/webhooks/2UNdS2U2oQRd5PaLtgINz`) for Google Docs and Gmail to `info@harezm.com`.
+- **Note**: The contact page succeeds only when NOTINGEN accepts the post. Do not put API tokens in the site.
 
 ## Workspace Index
 
